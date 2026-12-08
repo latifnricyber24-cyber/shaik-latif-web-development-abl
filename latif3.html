@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Doctor Appointment Booking</title>
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+body {
+    background: #f2f7fc;
+    color: #333;
+}
+header {
+    background: #3949ab;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+nav {
+    background: #283593;
+    padding: 15px;
+    text-align: center;
+}
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-weight: bold;
+}
+nav a:hover {
+    color: yellow;
+}
+.banner {
+    background: linear-gradient(120deg, #3949ab, #7986cb);
+    color: white;
+    text-align: center;
+    padding: 50px 20px;
+}
+.banner h2 {
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+.section {
+    text-align: center;
+    color: #3949ab;
+    margin: 30px;
+}
+.doctors {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    padding: 20px 5%;
+}
+.card {
+    background: white;
+    text-align: center;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px #ccc;
+    transition: 0.3s;
+}
+.card:hover {
+    transform: translateY(-5px);
+}
+.card img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+.card h3 {
+    color: #3949ab;
+    margin: 12px;
+}
+.card p {
+    margin: 8px;
+}
+button {
+    background: #3949ab;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+button:hover {
+    background: #283593;
+}
+.timings {
+    background: #e8eaf6;
+    padding: 25px;
+    margin: 25px 5%;
+    border-radius: 10px;
+}
+table {
+    width: 90%;
+    margin: 20px auto;
+    background: white;
+    border-collapse: collapse;
+}
+th, td {
+    border: 1px solid #ccc;
+    padding: 14px;
+    text-align: center;
+}
+th {
+    background: #3949ab;
+    color: white;
+}
+.booking {
+    background: white;
+    max-width: 650px;
+    width: 90%;
+    margin: 30px auto;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px #ccc;
+}
+.booking h2 {
+    text-align: center;
+    color: #3949ab;
+    margin-bottom: 20px;
+}
+.booking label {
+    display: block;
+    margin-top: 12px;
+    font-weight: bold;
+}
+.booking input,
+.booking select,
+.booking textarea {
+    width: 100%;
+    padding: 12px;
+    margin-top: 7px;
+    border: 1px solid #aaa;
+    border-radius: 5px;
+}
+.booking button {
+    margin-top: 20px;
+    width: 100%;
+}
+.info {
+    background: #e8eaf6;
+    padding: 25px;
+    text-align: center;
+    margin: 25px;
+    line-height: 2;
+}
+footer {
+    background: #283593;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+@media(max-width: 750px) {
+    .doctors {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+@media(max-width: 500px) {
+    .doctors {
+        grid-template-columns: 1fr;
+    }
+    nav a {
+        display: inline-block;
+        margin: 7px;
+    }
+}
+</style>
+</head>
+<body>
+
+<header>
+<h1>Health First Clinic</h1>
+<p>Online Doctor Appointment System</p>
+</header>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#doctors">Doctors</a>
+<a href="#timings">Timings</a>
+<a href="#booking">Book Appointment</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<section class="banner" id="home">
+<h2>Book Your Doctor Appointment</h2>
+<p>Get Quality Healthcare From Experienced Doctors</p>
+</section>
+
+<h2 class="section" id="doctors">Meet Our Doctors</h2>
+
+<section class="doctors">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d" alt="Doctor">
+<h3>Dr. Rahul Kumar</h3>
+<p>Cardiologist</p>
+<p>Experience: 12 Years</p>
+<p>Consultation: ₹500</p>
+<a href="#booking">
+<button>Book Now</button>
+</a>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2" alt="Doctor">
+<h3>Dr. Priya Sharma</h3>
+<p>Dermatologist</p>
+<p>Experience: 10 Years</p>
+<p>Consultation: ₹400</p>
+<a href="#booking">
+<button>Book Now</button>
+</a>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1622253692010-333f2da6031d" alt="Doctor">
+<h3>Dr. Arjun Reddy</h3>
+<p>Neurologist</p>
+<p>Experience: 8 Years</p>
+<p>Consultation: ₹600</p>
+<a href="#booking">
+<button>Book Now</button>
+</a>
+</div>
+
+</section>
+
+<section class="timings" id="timings">
+<h2>Doctor Consultation Timings</h2>
+
+<table>
+<tr>
+<th>Day</th>
+<th>Morning</th>
+<th>Evening</th>
+</tr>
+<tr>
+<td>Monday</td>
+<td>9 AM - 12 PM</td>
+<td>4 PM - 7 PM</td>
+</tr>
+<tr>
+<td>Tuesday</td>
+<td>9 AM - 12 PM</td>
+<td>4 PM - 7 PM</td>
+</tr>
+<tr>
+<td>Wednesday</td>
+<td>9 AM - 12 PM</td>
+<td>4 PM - 7 PM</td>
+</tr>
+<tr>
+<td>Thursday</td>
+<td>9 AM - 12 PM</td>
+<td>4 PM - 7 PM</td>
+</tr>
+<tr>
+<td>Friday</td>
+<td>9 AM - 12 PM</td>
+<td>4 PM - 7 PM</td>
+</tr>
+<tr>
+<td>Saturday</td>
+<td>9 AM - 1 PM</td>
+<td>Closed</td>
+</tr>
+</table>
+</section>
+
+<section class="booking" id="booking">
+<h2>Patient Appointment Form</h2>
+
+<form>
+<label>Patient Full Name</label>
+<input type="text" placeholder="Enter full name" required>
+
+<label>Email Address</label>
+<input type="email" placeholder="Enter email" required>
+
+<label>Mobile Number</label>
+<input type="tel" placeholder="Enter mobile number" required>
+
+<label>Age</label>
+<input type="number" min="1" max="120" placeholder="Enter age" required>
+
+<label>Gender</label>
+<select required>
+<option value="">Select Gender</option>
+<option>Male</option>
+<option>Female</option>
+<option>Other</option>
+</select>
+
+<label>Select Doctor</label>
+<select required>
+<option value="">Choose Doctor</option>
+<option>Dr. Rahul Kumar</option>
+<option>Dr. Priya Sharma</option>
+<option>Dr. Arjun Reddy</option>
+</select>
+
+<label>Select Specialization</label>
+<select>
+<option>Cardiology</option>
+<option>Dermatology</option>
+<option>Neurology</option>
+</select>
+
+<label>Appointment Date</label>
+<input type="date" required>
+
+<label>Appointment Time</label>
+<select required>
+<option value="">Select Time</option>
+<option>9:00 AM</option>
+<option>10:00 AM</option>
+<option>11:00 AM</option>
+<option>4:00 PM</option>
+<option>5:00 PM</option>
+<option>6:00 PM</option>
+</select>
+
+<label>Describe Your Problem</label>
+<textarea rows="4" placeholder="Enter your health concern"></textarea>
+
+<button type="submit">Book Appointment</button>
+</form>
+</section>
+
+<section class="info">
+<h2>Why Choose Us?</h2>
+<p>Experienced Doctors</p>
+<p>Easy Appointment Booking</p>
+<p>Affordable Consultation</p>
+<p>Quality Healthcare Services</p>
+</section>
+
+<footer id="contact">
+<h3>Health First Clinic</h3>
+<p>Email: healthfirst@gmail.com</p>
+<p>Phone: +91 9876543210</p>
+<p>Address: Hyderabad, Telangana</p>
+<p>© 2026 Health First Clinic</p>
+</footer>
+
+</body>
+</html>
